@@ -5,4 +5,4 @@
 | Juuso         | 6.5h         |45min        |       |   |
 | Pieta         | 2h + 4h      |45min + 1h   |       |   |
 | Sofia Riekola | 2h           |45min        |       |   |
-| Richard Raita | 2h           |45min        |       |   |
+| Richard Raita | 6h           |6h           |       |   |
