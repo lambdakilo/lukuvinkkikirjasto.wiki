@@ -1,8 +1,8 @@
-| Nimet         | Sprintti 1   | Sprintti 2          | Sprintti 3 |
-|---------------|--------------|---------------------|------------|
-| Akira Taguchi | 2h + 2h + 2h |45min + 15min + 30min|   |
-| Otso Helos    | 2h + 3h + 1h |45min + 4h + 1.25h   |   |
-| Juuso         | 6.5h         |45min        |       |   |
-| Pieta         | 2h + 4h      |45min + 1h   |       |   |
-| Sofia Riekola | 2h           |45min        |       |   |
-| Richard Raita | 6h           |6h           |       |   |
+| Nimet         | Sprintti 1   | Sprintti 2                    | Sprintti 3 |
+|---------------|--------------|-------------------------------|------------|
+| Akira Taguchi | 2h + 2h + 2h |45min + 15min + 30min + 1h45min||
+| Otso Helos    | 2h + 3h + 1h |45min + 4h + 1h 15min          ||
+| Juuso         | 6h30min      |45min                          ||
+| Pieta         | 2h + 4h      |45min + 1h                     ||
+| Sofia Riekola | 2h           |45min                          ||
+| Richard Raita | 6h           |6h                             ||
